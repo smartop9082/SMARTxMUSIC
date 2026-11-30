@@ -169,7 +169,7 @@ speedtest_title:    "⚡ sᴘᴇᴇᴅᴛᴇsᴛ ʀᴇsᴜʟᴛs"
 # ── /stats (owner-only diagnostic; only headline text localized) ───────────────
 stats_fetching: "❍ ғᴇᴛᴄʜɪɴɢ sᴛᴀᴛs, ᴘʟᴇᴀsᴇ ᴡᴀɪᴛ..."
 stats_system_error_title: "❍ sʏsᴛᴇᴍ sᴛᴀᴛs ᴇʀʀᴏʀ"
-stats_title: "❍ sʜɪᴢᴜᴍᴜsɪᴄ sᴛᴀᴛs"
+stats_title: "❍ SMART ᴍᴜsɪᴄ sᴛᴀᴛs"
 
 # ── /broadcast, /gcast (owner-only) ────────────────────────────────────────────
 bc_already_running_title: "❍ ᴀ ʙʀᴏᴀᴅᴄᴀsᴛ ɪs ᴀʟʀᴇᴀᴅʏ ʀᴜɴɴɪɴɢ"
